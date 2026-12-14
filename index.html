@@ -12,3 +12,4 @@ function sendCode(){
 }
 window.addEventListener('message',e=>{if(e.source===window.opener&&e.origin===origin&&e.data?.type==='cnc-ack'){clearInterval(retryTimer);status.textContent='Đã gửi mã về Web App';window.close()}});
 </script></body></html>
+
